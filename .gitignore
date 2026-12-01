@@ -1,0 +1,16 @@
+# Java compiled files
+*.class
+
+# VS Code settings
+.vscode/
+
+# Libraries (optional if you push lib folder)
+
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+*.bak
